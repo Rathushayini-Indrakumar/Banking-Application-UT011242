@@ -1,0 +1,14 @@
+Z:\My Lab Activities\C#\Banking Application\Banking Application\bin\Debug\net8.0\Banking Application.exe
+Z:\My Lab Activities\C#\Banking Application\Banking Application\bin\Debug\net8.0\Banking Application.deps.json
+Z:\My Lab Activities\C#\Banking Application\Banking Application\bin\Debug\net8.0\Banking Application.runtimeconfig.json
+Z:\My Lab Activities\C#\Banking Application\Banking Application\bin\Debug\net8.0\Banking Application.dll
+Z:\My Lab Activities\C#\Banking Application\Banking Application\bin\Debug\net8.0\Banking Application.pdb
+Z:\My Lab Activities\C#\Banking Application\Banking Application\obj\Debug\net8.0\Banking Application.GeneratedMSBuildEditorConfig.editorconfig
+Z:\My Lab Activities\C#\Banking Application\Banking Application\obj\Debug\net8.0\Banking Application.AssemblyInfoInputs.cache
+Z:\My Lab Activities\C#\Banking Application\Banking Application\obj\Debug\net8.0\Banking Application.AssemblyInfo.cs
+Z:\My Lab Activities\C#\Banking Application\Banking Application\obj\Debug\net8.0\Banking Application.csproj.CoreCompileInputs.cache
+Z:\My Lab Activities\C#\Banking Application\Banking Application\obj\Debug\net8.0\Banking Application.dll
+Z:\My Lab Activities\C#\Banking Application\Banking Application\obj\Debug\net8.0\refint\Banking Application.dll
+Z:\My Lab Activities\C#\Banking Application\Banking Application\obj\Debug\net8.0\Banking Application.pdb
+Z:\My Lab Activities\C#\Banking Application\Banking Application\obj\Debug\net8.0\Banking Application.genruntimeconfig.cache
+Z:\My Lab Activities\C#\Banking Application\Banking Application\obj\Debug\net8.0\ref\Banking Application.dll
